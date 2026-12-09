@@ -1,4 +1,4 @@
-![MasterHead](./banner-github.jpg)
+![MasterHead](./banner.png)
 
 <h1 align="left">Hi 👋 I'm Shahin Hossain.</h1>
 <h3 align="left">Fullstack Developer | React.js | Next.js | Express.js </h2>
